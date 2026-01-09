@@ -1,33 +1,58 @@
 body {
     font-family: Arial, sans-serif;
+    background: #f4f6f8;
     text-align: center;
-    background-color: #f4f4f4;
 }
 
-h2 {
-    margin-top: 20px;
+h1 {
+    margin-bottom: 10px;
 }
 
 .controls {
-    margin: 20px;
+    margin: 15px 0;
 }
 
-button {
-    padding: 8px 14px;
+.controls button,
+.controls select {
+    padding: 8px 12px;
     margin: 5px;
-    cursor: pointer;
 }
 
-#array-container {
+#array {
     display: flex;
     justify-content: center;
-    align-items: flex-end;
-    height: 300px;
-    margin-top: 20px;
+    gap: 12px;
+    margin: 20px 0;
 }
 
-.bar {
-    width: 30px;
-    margin: 0 3px;
-    background-color: steelblue;
+.box {
+    padding: 15px;
+    background: #3498db;
+    color: white;
+    border-radius: 6px;
+    font-size: 18px;
+    min-width: 40px;
+}
+
+.comparing {
+    background: orange !important;
+}
+
+.swapping {
+    background: red !important;
+}
+
+.sorted {
+    background: green !important;
+}
+
+#history {
+    width: 70%;
+    margin: auto;
+    height: 200px;
+    overflow-y: auto;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
 }

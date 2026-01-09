@@ -7,17 +7,30 @@
 </head>
 <body>
 
-<h2>Sorting Algorithms Visualizer</h2>
+<h1>Sorting Algorithms – DSA Project</h1>
 
 <div class="controls">
-    <button onclick="generateArray()">Generate Array</button>
-    <button onclick="bubbleSort()">Bubble Sort</button>
-    <button onclick="mergeSortStart()">Merge Sort</button>
-    <button onclick="quickSortStart()">Quick Sort</button>
-    <button onclick="heapSort()">Heap Sort</button>
+    <select id="algorithm">
+        <option value="bubble">Bubble Sort</option>
+        <option value="quick">Quick Sort</option>
+        <option value="merge">Merge Sort</option>
+        <option value="heap">Heap Sort</option>
+    </select>
+
+    <button onclick="generateArray()">Generate</button>
+    <button onclick="shuffleArray()">Shuffle</button>
+    <button onclick="startSort()">Start</button>
+    <button onclick="pauseResume()">Pause / Resume</button>
+    <button onclick="clearAll()">Clear</button>
+
+    <label>Speed</label>
+    <input type="range" id="speed" min="100" max="900" value="400">
 </div>
 
-<div id="array-container"></div>
+<div id="array"></div>
+
+<h3>Execution History</h3>
+<div id="history"></div>
 
 <script src="script.js"></script>
 </body>
